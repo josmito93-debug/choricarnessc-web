@@ -1,0 +1,19 @@
+CHORICARNES SC — CÓMO ABRIR LA WEB
+
+OPCIÓN 1 — RECOMENDADA Y MÁS FÁCIL
+Abre el archivo:
+Choricarnes_SC_Web_Autocontenida.html
+
+Ese archivo contiene dentro las fotos, estilos, carrito y programación. No necesita la carpeta assets para visualizarse.
+
+OPCIÓN 2 — PROYECTO COMPLETO PARA HOSTING
+Mantén juntos estos archivos y carpetas:
+- index.html
+- styles.css
+- app.js
+- config.js
+- manifest.webmanifest
+- service-worker.js
+- carpeta assets
+
+Luego abre index.html. No saques index.html fuera de la carpeta porque perderá las fotos.

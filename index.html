@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0b0d" />
+  <meta name="description" content="Pide choripanes, pepitos, hamburguesas, parrillas y más en Choricarnes sc. Delivery y take out con pedido directo por WhatsApp." />
+  <meta property="og:title" content="Choricarnes sc | Pedidos online" />
+  <meta property="og:description" content="Arma tu pedido, personalízalo y envíalo organizado por WhatsApp." />
+  <meta property="og:image" content="assets/og-cover.webp" />
+  <meta property="og:type" content="website" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preload" href="assets/hero-food.webp" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Choricarnes sc | Pedidos</title>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="announcement">
+    <div class="shell announcement__inner">
+      <span class="announcement__dot"></span>
+      <span id="statusText">Consultando horario…</span>
+      <span class="announcement__sep">•</span>
+      <span>Delivery y retiro</span>
+      <a href="#menu">Pedir ahora <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="shell nav">
+      <a class="brand" href="#top" aria-label="Choricarnes sc, inicio">
+        <img src="assets/logo.png" alt="Choricarnes sc" />
+        <span class="brand__copy">
+          <strong>Choricarnes</strong>
+          <small>Parrillas y choripanes</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#menu">Menú</a>
+        <a href="#promo">Promos</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+
+      <button class="cart-trigger" id="openCart" type="button" aria-label="Abrir carrito">
+        <span class="icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.3 10.1a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7.1M9 20h.01M18 20h.01"/></svg></span>
+        <span class="cart-trigger__label">Carrito</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--chori">
+      <div class="hero__image" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="shell hero__content">
+        <div class="hero__copy reveal">
+          <span class="eyebrow"><span></span> Parrilla top de la ciudad</span>
+          <h1>Choripanes, pepitos y grill con sabor <em>Choricarnes.</em></h1>
+          <p>Arma tu pedido con delivery o retiro, agrega bebidas y contornos, y envía la orden completa por WhatsApp sin complicaciones.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#menu">Ver menú<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <button class="btn btn--glass" id="heroOpenCart" type="button">Ver mi carrito</button>
+          </div>
+          <div class="hero__proof">
+            <div><strong>12:00 PM – 10:30 PM</strong><span>Lunes a domingo</span></div>
+            <div><strong>WhatsApp directo</strong><span>Pedido ordenado y rápido</span></div>
+          </div>
+        </div>
+
+        <div class="order-mode-card reveal reveal--delay">
+          <div class="order-mode-card__head">
+            <div><span class="mini-label">¿Cómo lo quieres?</span><h2>Elige tu modalidad</h2></div>
+            <span class="live-pill"><i></i> En línea</span>
+          </div>
+          <div class="segmented" role="group" aria-label="Tipo de pedido">
+            <button class="segmented__button is-active" data-service="delivery" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h3l3 3v3h-6zM7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg><span><strong>Delivery</strong><small>A tu dirección</small></span></button>
+            <button class="segmented__button" data-service="takeout" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8ZM8 8V6a4 4 0 0 1 8 0v2"/></svg><span><strong>Retiro</strong><small>Busca en el local</small></span></button>
+          </div>
+          <div class="order-mode-card__notice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 7v5l3 2"/></svg><p><strong>Tu orden sale clara</strong><br><span>Con productos, extras, cantidades y total listo para WhatsApp.</span></p></div>
+          <a class="btn btn--primary btn--wide" href="#menu">Comenzar pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Beneficios">
+      <div class="shell benefits__grid">
+        <article class="benefit reveal"><span class="benefit__icon">01</span><div><strong>Carrito premium</strong><p>Súper fácil de usar en mobile, con cantidad, extras y resumen claro.</p></div></article>
+        <article class="benefit reveal"><span class="benefit__icon">02</span><div><strong>Upsells automáticos</strong><p>El carrito te sugiere bebidas, contornos y antojos para aumentar el ticket.</p></div></article>
+        <article class="benefit reveal"><span class="benefit__icon">03</span><div><strong>Fiel a la marca</strong><p>Diseño oscuro con acentos naranjas y textura inspirada en su gráfica actual.</p></div></article>
+      </div>
+    </section>
+
+    <section class="feature-banner" id="promo">
+      <div class="shell feature-banner__grid reveal">
+        <div class="feature-banner__copy">
+          <span class="eyebrow eyebrow--dark"><span></span> Promo destacada</span>
+          <h2>Jueves de Pepitos.</h2>
+          <p>Pepitos especiales de <strong>lomo de cerdo</strong> o <strong>solomo al grill</strong> con precio promocional referencial de <strong>5.50 USD</strong> según la historia suministrada.</p>
+          <button class="btn btn--primary" type="button" data-product-id="pepito-pollo">Pedir un pepito</button>
+        </div>
+        <div class="feature-banner__visual"><img src="assets/pepito.webp" alt="Pepito promocional" loading="lazy" /></div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow eyebrow--dark"><span></span> Menú Choricarnes</span><h2>Todo lo que se ve en su carta, listo para pedir.</h2></div>
+          <p>Precios tomados de los artes suministrados. Puedes agregar observaciones y el pedido llegará ordenado por WhatsApp.</p>
+        </div>
+        <div class="category-scroll" id="categoryTabs" aria-label="Categorías del menú"></div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="spotlight spotlight--chori">
+      <div class="shell spotlight__grid">
+        <div class="spotlight__visual reveal"><img src="assets/parrillero.webp" alt="Bowl parrillero" loading="lazy" /><span class="spotlight__stamp">Top seller</span></div>
+        <div class="spotlight__copy reveal"><span class="eyebrow eyebrow--dark"><span></span> Para los que quieren más</span><h2>Sube el ticket con un bowl o una picada.</h2><p>Si el cliente pide hamburguesa, choripán o pepito, el carrito puede sugerir una bebida, un contorno o una picada para compartir. Todo pensado para upsell.</p><div class="spotlight__price"><span>Desde</span><strong>$ 18.000 COP</strong></div><button class="btn btn--primary" type="button" data-product-id="bowl-res">Agregar bowl</button></div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div class="shell">
+        <div class="section-heading section-heading--center reveal"><div><span class="eyebrow eyebrow--dark"><span></span> Rápido y claro</span><h2>Tu pedido en tres pasos.</h2></div></div>
+        <div class="steps">
+          <article class="step reveal"><span>1</span><h3>Elige</h3><p>Explora choripanes, pepitos, bowls, cortes y bebidas.</p></article>
+          <article class="step reveal"><span>2</span><h3>Personaliza</h3><p>Selecciona contornos, salsas y notas especiales para cocina.</p></article>
+          <article class="step reveal"><span>3</span><h3>Envía</h3><p>La orden se abre en WhatsApp con nombre, dirección, totales y detalle.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location" id="ubicacion">
+      <div class="shell location__card reveal">
+        <div class="location__copy">
+          <span class="eyebrow"><span></span> Visítalos</span>
+          <h2>Barrio Obrero, San Cristóbal.</h2>
+          <p>Los choripanes y parrillas más top de la ciudad. Delivery y retiro en horario corrido.</p>
+          <div class="location__details"><div><small>Horario</small><strong>Lun–Dom · 12:00 PM a 10:30 PM</strong></div><div><small>WhatsApp</small><strong>+58 424-748-9127</strong></div></div>
+          <div class="location__actions"><a class="btn btn--primary" href="https://wa.me/584247489127" target="_blank" rel="noopener">Abrir WhatsApp</a><a class="btn btn--glass" href="https://www.instagram.com/choricarnessc/" target="_blank" rel="noopener">Instagram</a></div>
+        </div>
+        <div class="location__art" aria-hidden="true"><div class="pin"><span></span></div><p>Barrio Obrero<br><small>San Cristóbal</small></p></div>
+      </div>
+    </section>
+
+    <section class="menu-gallery">
+      <div class="shell">
+        <details>
+          <summary>Ver artes originales del menú suministrados</summary>
+          <div class="menu-gallery__grid">
+            <a href="assets/menu-1.webp" target="_blank"><img src="assets/menu-1.webp" alt="Menú 1 de Choricarnes" loading="lazy" /></a>
+            <a href="assets/menu-2.webp" target="_blank"><img src="assets/menu-2.webp" alt="Menú 2 de Choricarnes" loading="lazy" /></a>
+            <a href="assets/menu-promo.webp" target="_blank"><img src="assets/menu-promo.webp" alt="Promo de pepitos" loading="lazy" /></a>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <a class="brand brand--footer" href="#top"><img src="assets/logo.png" alt="" /><span class="brand__copy"><strong>Choricarnes</strong><small>sc</small></span></a>
+      <p>Choripanes, pepitos, hamburguesas, bowls, picadas y cortes al grill.</p>
+      <div class="footer__links"><a href="#menu">Menú</a><a href="https://www.instagram.com/choricarnessc/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/584247489127" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="shell footer__bottom"><span>© <span id="year"></span> Choricarnes sc</span><span>Web premium con pedido por WhatsApp.</span></div>
+  </footer>
+
+  <button class="mobile-cart-bar" id="mobileCartBar" type="button" aria-label="Ver carrito"><span><strong id="mobileCartCount">0 productos</strong><small>Ver carrito</small></span><strong id="mobileCartTotal">$ 0</strong></button>
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer__header"><div><span class="mini-label">Tu selección</span><h2 id="cartTitle">Carrito</h2></div><button class="icon-button" id="closeCart" type="button" aria-label="Cerrar carrito">×</button></div>
+    <div class="drawer__service"><button class="is-active" data-service="delivery" type="button">🚚 Delivery</button><button data-service="takeout" type="button">🛍 Retiro</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-upsell" id="cartUpsell"></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">$ 0</strong></div><div><span>Delivery</span><strong id="deliveryLine">Por confirmar</strong></div><small>Las zonas y tarifa de delivery se confirman por WhatsApp.</small><button class="btn btn--primary btn--wide" id="checkoutButton" type="button">Continuar pedido</button></div>
+  </aside>
+
+  <section class="modal product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal__sheet"><button class="modal__close" data-close-modal type="button" aria-label="Cerrar">×</button>
+      <div class="product-modal__visual"><img id="productModalImage" alt="" /><span id="productModalBadge"></span></div>
+      <div class="product-modal__content"><span class="mini-label" id="productModalCategory"></span><h2 id="productModalTitle"></h2><p id="productModalDescription"></p>
+        <form id="productForm"><div id="productOptions"></div>
+          <label class="field"><span>Nota para cocina <small>(opcional)</small></span><textarea id="productNote" rows="3" placeholder="Ej.: salsa aparte, sin cebolla…"></textarea></label>
+          <button class="btn btn--primary btn--wide product-submit" type="submit"><span>Agregar al carrito</span><strong id="productModalPrice">$ 0</strong></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal checkout-modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal__sheet checkout-sheet"><button class="modal__close" data-close-modal type="button" aria-label="Cerrar">×</button>
+      <div class="checkout-header"><span class="mini-label">Último paso</span><h2 id="checkoutTitle">Datos para tu pedido</h2><p>WhatsApp se abrirá con la orden lista para enviar.</p></div>
+      <form id="checkoutForm" class="checkout-form">
+        <div class="checkout-mode"><button class="is-active" data-service="delivery" type="button">🚚 Delivery</button><button data-service="takeout" type="button">🛍 Retiro</button></div>
+        <div class="field-grid"><label class="field"><span>Nombre completo</span><input id="customerName" name="name" autocomplete="name" required placeholder="Tu nombre" /></label><label class="field"><span>Teléfono</span><input id="customerPhone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="Ej.: 0424 000 0000" /></label></div>
+        <div id="deliveryFields"><label class="field"><span>Dirección</span><input id="customerAddress" name="address" placeholder="Tu dirección" required /></label><label class="field"><span>Referencia</span><input id="customerReference" name="reference" placeholder="Punto de referencia" /></label></div>
+        <div class="field-grid"><label class="field"><span>Método de pago</span><select id="paymentMethod" name="payment"><option>Efectivo</option><option>Pago móvil</option><option>Transferencia</option><option>Tarjeta</option></select></label><label class="field"><span>Hora solicitada</span><input id="requestedTime" name="time" placeholder="Lo antes posible" value="Lo antes posible" /></label></div>
+        <label class="field"><span>Comentario general</span><textarea id="checkoutNote" name="comment" rows="3" placeholder="Algo importante para el pedido"></textarea></label>
+        <div class="checkout-review" id="checkoutReview"></div>
+        <button class="btn btn--primary btn--wide" type="submit">Enviar a WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
